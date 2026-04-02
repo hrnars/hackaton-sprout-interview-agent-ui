@@ -24,7 +24,10 @@ export async function POST(req: Request) {
   try {
     body = await req.json();
   } catch {
-    return NextResponse.json({ valid: false as const, error: 'Body JSON tidak valid' }, { status: 400 });
+    return NextResponse.json(
+      { valid: false as const, error: 'Body JSON tidak valid' },
+      { status: 400 }
+    );
   }
 
   const accessCode =
