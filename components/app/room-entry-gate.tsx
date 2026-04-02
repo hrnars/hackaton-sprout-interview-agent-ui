@@ -118,7 +118,12 @@ export function RoomEntryGate({ queryParamKey = 'accessCode', onSuccess }: RoomE
             </p>
           ) : null}
 
-          <Button type="submit" size="lg" className="mt-1 w-full rounded-full font-mono text-xs font-bold tracking-wider uppercase" disabled={submitting}>
+          <Button
+            type="submit"
+            size="lg"
+            className="mt-1 w-full rounded-full font-mono text-xs font-bold tracking-wider uppercase"
+            disabled={submitting}
+          >
             {submitting ? (
               <>
                 <Loader className="size-4 animate-spin" aria-hidden />
